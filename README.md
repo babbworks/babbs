@@ -4,6 +4,23 @@
 Everything here is a running capture of an exploratory dialogue between the owner
 and an assistant, consolidated 2026-12-06 so the trail survives context loss.
 
+---
+
+### 📄 Recent Research
+
+> **Babb — For the World and the Universe** &nbsp;·&nbsp; *visionary white paper, v1, 2026-12-06*
+>
+> An eight-page vision of Babb as a companion for anyone doing consequential work —
+> from fibre-connected offices to intermittent rural villages, from field crews at the
+> edge of infrastructure to astronauts and settlers off-world, down to the extreme
+> case of a programmable calculator.
+>
+> &nbsp;&nbsp;**→** [**Read the PDF**](docs/whitepaper/babb-for-the-world-and-the-universe-v1.pdf)
+> &nbsp;·&nbsp; [Markdown source](docs/whitepaper/babb-for-the-world-and-the-universe-v1.md)
+> &nbsp;·&nbsp; [`docs/whitepaper/`](docs/whitepaper/)
+
+---
+
 This repo is the design home for **Babb**, the personal agent that borrows a model
 when one is available and keeps serving when one isn't. Babb is not a product
 inside this repo — it's a conception that composes work living elsewhere in the
